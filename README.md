@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Sri Harsha Mudumba</h1>
 <p align="center">
-  <em>AI Engineer @ TechVista | ex-ML Engineer @ Procal Technologies<br>
+  <em>AI Engineer @ TechVista | ex-ML Engineer @ Procal Technologies | ex-SWE @ Cognizant Technology Solutions <br>
   MS Computer Engineering, Iowa State University</em>
 </p>
 
